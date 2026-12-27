@@ -1,6 +1,6 @@
 # docker-openssl-fips-builder roadmap
 
-> **Status: REFERENCE** · Last verified: 2026-10-08
+> **Status: REFERENCE** · Last verified: 2026-12-27
 > Changes are proposed by docs-only PR.
 
 ## Mission
@@ -15,22 +15,23 @@ None open; target kind RC.
 ## Now
 
 - [#7](../../issues/7) deterministic trivy-image gate on a vulnerable image — blocked: labelled task:blocked
-- [#13](../../issues/13) signed release artifacts (IS-14) — open
-- [#14](../../issues/14) docs conformance: index and serena — open
-- readiness: release artifacts signed before the first RC (#13) — open
+- [#24](../../issues/24) handbook conformance: CI, review and scan workflows, `docs/SPEC.md` — open
+- [#29](../../issues/29) CI template files at the handbook's current version — open
 
 ## Next
 
-- [#10](../../issues/10) decommissioned task-worker.yml removed from CI — open
+Nothing queued.
 
 ## Later
 
-Nothing accepted. New work arrives as issues.
+- readiness: release artifacts signed before the first RC ([#13](../../issues/13), closed as deferred) — open
+
+New work arrives as issues.
 
 ## Dependencies
 
 - Up: none; no go.mod, no in-house module pins.
-- Down: hosts and images that install the released `fips.so` provider module.
+- Down: hosts and images that install the `fips.so` provider module, from the first release; nothing is released yet.
 
 ## Non-goals
 
